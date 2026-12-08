@@ -1,7 +1,11 @@
-Hi, this is Weitao Wang. I am a software engineer at Google. Before that, I received my Ph.D. from [Rice University](https://www.rice.edu/), advised by [Prof. T. S. Eugene Ng](https://www.cs.rice.edu/~eugeneng/). I also worked closely with [Prof. Ang Chen](https://www.cs.rice.edu/~angchen/), and a group of great researchmates: [Sushovan Das](https://www.linkedin.com/in/sushovan-das-5aa913a9/), [Xinyu Crystal Wu](https://www.linkedin.com/in/xinyu-wu-9511851a6/), and [Zhuang Wang](https://zhuangwang93.github.io/).
-&nbsp;&nbsp;&nbsp;&nbsp;My newest research focuses on decentralizing centralized algorithms. This is a unique research direction, making use of the telemetry information from a distributed environment to achieve global optimal or pareto optimal state, which previously can only be approached by centralized algorithms.
-&nbsp;&nbsp;&nbsp;&nbsp;I grew up in Anhui, China. And before joining Rice, I received my B.S. degree in Computer Science from [Shanghai Jiao Tong Univeristy](https://en.sjtu.edu.cn/) in 2018.
-&nbsp;&nbsp;&nbsp;&nbsp;Full CV is [here](https://weitaowang.site/other_files/CV_250924.pdf).
+Hi, this is Weitao Wang. I am an engineer at Apple. Before this, I worked at Google Cloud on LLM infra and networking infra and then at Bytedance on LLM infra. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;I received my PhD from [Rice University](https://www.rice.edu/), advised by [Prof. T. S. Eugene Ng](https://www.cs.rice.edu/~eugeneng/).
+<!-- &nbsp;&nbsp;&nbsp;&nbsp;My newest research focuses on decentralizing centralized algorithms. This is a unique research direction, making use of the telemetry information from a distributed environment to achieve global optimal or pareto optimal state, which previously can only be approached by centralized algorithms. -->
+And before joining Rice, I received my B.S. degree in Computer Science from [Shanghai Jiao Tong Univeristy](https://en.sjtu.edu.cn/) in 2018.
+
+&nbsp;&nbsp;&nbsp;&nbsp;I grew up in Anhui, China. 
+<!-- &nbsp;&nbsp;&nbsp;&nbsp;Full CV is [here](https://weitaowang.site/other_files/CV_250924.pdf). -->
 
 ### Publications
 You can also browse my [Google Scholar profile](https://scholar.google.com/citations?user=0wdebjkAAAAJ&hl=en).
