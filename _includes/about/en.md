@@ -1,4 +1,4 @@
-Hi, this is Weitao Wang. I am an engineer at Apple. Before this, I worked at Google Cloud on LLM&Networking infra and then at Bytedance on LLM infra. My current work focuses on post training, mostly SFT and RL.
+Hi, this is Weitao Wang. I am an engineer at Apple. Before this, I worked at Google Cloud on LLM & Networking infra and then at Bytedance on LLM infra. My current work focuses on post training, mostly SFT and RL.
 &nbsp;&nbsp;&nbsp;&nbsp;I received my PhD from [Rice University](https://www.rice.edu/), advised by [Prof. T. S. Eugene Ng](https://www.cs.rice.edu/~eugeneng/). And before joining Rice, I received my B.S. degree in Computer Science from [Shanghai Jiao Tong Univeristy](https://en.sjtu.edu.cn/) in 2018.
 &nbsp;&nbsp;&nbsp;&nbsp;I grew up in Anhui, China. 
 <!-- &nbsp;&nbsp;&nbsp;&nbsp;Full CV is [here](https://weitaowang.site/other_files/CV_250924.pdf). -->
